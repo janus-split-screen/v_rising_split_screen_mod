@@ -98,7 +98,9 @@ Game.launchMessage = (FIRST ? "First start: Janus downloads a mod loader (33 MB)
   "The others join by themselves once the world has loaded. New vampires wake up together in the crypt: " +
   "Player 1 goes through the first steps.\n\n" +
   "Press Start and Select together (don't hold them): go to another player, revive, options.\n\n" +
-  "To stop, player 1 chooses System -> Save & Exit.";
+  "To stop, player 1 chooses System -> Save & Exit.\n\n" +
+  "Beta: this mod is AI written. It has been tested thoroughly, but V Rising is a big game and there may still " +
+  `be some issues. Please report them at https://github.com/${REPO}/issues`;
 
 const BEPINEX = {
   url: "https://thunderstore.io/package/download/BepInEx/BepInExPack_V_Rising/1.733.2/",
