@@ -1,0 +1,17 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>disable</Nullable>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <NoWarn>$(NoWarn);CS1701;CS1702;CS0436;MSB3277;NETSDK1138</NoWarn>
+    <Game Condition="'$(Game)'==''">$(HOME)/.local/share/vrss_dev/game</Game>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Game)/BepInEx/core/*.dll" Private="false" />
+    <Reference Include="$(Game)/BepInEx/interop/*.dll" Private="false" />
+  </ItemGroup>
+</Project>
