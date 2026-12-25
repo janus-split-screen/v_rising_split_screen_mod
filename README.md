@@ -29,6 +29,5 @@ Alternatively, SplitScreen.dll can be loaded with BepInEx 6 ([BepInExPack V Risi
 Please report any issues in [GitHub issues](https://github.com/janus-split-screen/v_rising_split_screen_mod/issues).
 
 - Made for V Rising 1.1.13.0. A game update may break the mod.
-- Testing was done on Linux with Proton and virtual controllers. The mod has not been played on Windows yet.
-- Only one player can build at a time.
+- Only one player can use build menu at a time.
 - Four views need a strong computer. Lower the graphics settings if it runs slowly.
